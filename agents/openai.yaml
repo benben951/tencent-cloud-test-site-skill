@@ -1,0 +1,3 @@
+display_name: Tencent Cloud Test Site
+short_description: Build a Tencent Cloud probe site.
+default_prompt: Create a Tencent Cloud probe site, run local checks, and prepare safe deployment instructions.
